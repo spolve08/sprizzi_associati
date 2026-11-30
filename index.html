@@ -1,1 +1,61 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sprizzi Associati — AI2B Hackathon</title>
+<!--
+  REDIRECT: quando l'app è pronta, togli il commento alla riga qui sotto
+  e metti l'indirizzo giusto. Chi scansiona il QR verrà portato lì.
+  <meta http-equiv="refresh" content="0; url=https://INDIRIZZO-DELLA-APP">
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root { --paper:#F3F0E8; --ink:#14140F; --muted:#5C5A52; --accent:#FF5A1F; }
+  * { box-sizing:border-box; }
+  html,body { margin:0; height:100%; }
+  body {
+    background:var(--paper); color:var(--ink);
+    font-family:Inter, system-ui, sans-serif;
+    display:flex; align-items:center; justify-content:center;
+    padding:32px 24px;
+  }
+  main { width:100%; max-width:520px; display:flex; flex-direction:column; gap:40px; }
+  .mono { font-family:'JetBrains Mono', ui-monospace, monospace; font-size:12px;
+          letter-spacing:.12em; text-transform:uppercase; color:var(--muted); }
+  h1 { margin:0; font-family:'Space Grotesk', sans-serif; font-weight:700;
+       font-size:clamp(44px, 12vw, 72px); line-height:.92; letter-spacing:-.035em; }
+  h1 span { color:var(--accent); }
+  .status { display:flex; align-items:center; gap:10px; }
+  .dot { width:10px; height:10px; border-radius:50%; background:var(--accent);
+         animation:pulse 1.6s ease-in-out infinite; }
+  @keyframes pulse { 50% { opacity:.25; } }
+  p { margin:0; font-size:17px; line-height:1.55; max-width:42ch; }
+  footer { border-top:1px solid var(--ink); padding-top:14px;
+           display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; }
+  footer .names { font-size:14px; font-weight:500; }
+</style>
+</head>
+<body>
+<main>
+  <span class="mono">AI2B Hackathon</span>
+
+  <div style="display:flex; flex-direction:column; gap:20px">
+    <h1>Sprizzi<br>Associati<span>.</span></h1>
+    <div class="status">
+      <span class="dot" aria-hidden="true"></span>
+      <span class="mono" style="color:var(--ink)">Demo in arrivo</span>
+    </div>
+    <p>Qui troverete la demo interattiva del nostro progetto. Stiamo dando gli ultimi ritocchi: tornate a trovarci a breve.</p>
+  </div>
+
+  <footer>
+    <span class="names">Alberto Spolverato &amp; Rodolfo Rizzi</span>
+    <span class="mono">Team</span>
+  </footer>
+</main>
+</body>
+</html>
 
